@@ -2,5 +2,6 @@ title: APCS_Solutions
 description: APCS Approach and thoughts (Contains C++ and Python Solutions)
 url: "https://Koten-Kris.github.io"
 baseurl: "/APCS_Solutions"
+theme: jekyll-theme-cayman
 plugins:
   - jekyll-sitemap
