@@ -25,6 +25,7 @@
 * **時間複雜度**：O(N \log N)。主要的效能開銷在於一開始對 N 條線段進行排序。排序完成後，我們只用一個迴圈由後往前走訪一次，走訪的時間只需要 O(N)。整體效率高！
 * **空間複雜度**：O(N)。用於儲存所有線段的座標以及最終的答案陣列 `Answer`。
 # C++
+
 ```CPP
 #include <bits/stdc++.h>
 
@@ -93,7 +94,9 @@ int main()
     cout << Total;
 }
 ```
+
 # Python
+
 ```Python
 import sys
 
