@@ -5,3 +5,10 @@ baseurl: "/APCS_Solutions"
 theme: jekyll-theme-cayman
 plugins:
   - jekyll-sitemap
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+  parse_block_html: true
+  gfm_quirks: [no_auto_typographic, paragraph_end]
