@@ -41,6 +41,7 @@
 >*注意:`bisect`和`bound`回傳的性質差異*
 # 程式碼
 # C++
+
 ```CPP
 #include <bits/stdc++.h>
 // 競賽常用巨集：快速簡化 sort 與二分搜尋的範圍代碼
@@ -130,7 +131,9 @@ int main()
     cout << Total; //輸出最終總反射次數
 }
 ```
+
 # Python
+
 ```Python
 import sys
 from collections import defaultdict
@@ -210,4 +213,5 @@ if Y[0]:
         
 print(Total)
 ```
+
 <small>*後記：這是我寫的第一篇正式解題報告。當初在寫這題時，在 ZeroJudge 上吃了很多次的 TLE。後來發現只要資料量一稀疏，大陣列就會浪費極多記憶體，最後想通了改用 unordered_map 搭配二分搜尋法優化，才終於順利 AC！真的非常有成就感。*</small>
